@@ -1,0 +1,30 @@
+{
+	"name": "advent_of_code_2025",
+	"version": "1.0.0",
+	"description": "Solutions for Advent of Code 2025 challenges",
+	"keywords": [
+		"advent-of-code",
+		"2025",
+		"typescript"
+	],
+	"homepage": "https://github.com/aposte7/advent_of_code_2025#readme",
+	"bugs": {
+		"url": "https://github.com/aposte7/advent_of_code_2025/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/aposte7/advent_of_code_2025.git"
+	},
+	"license": "MIT",
+	"author": "aposte7",
+	"type": "module",
+	"main": "index.js",
+	"scripts": {
+		"start": "ts-node --esm",
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"devDependencies": {
+		"ts-node": "^10.9.2",
+		"typescript": "^5.9.3"
+	}
+}

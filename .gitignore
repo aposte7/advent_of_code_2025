@@ -1,0 +1,70 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json.tmp
+
+# Build / output
+dist/
+build/
+out/
+lib/
+*.tgz
+
+# TypeScript
+*.tsbuildinfo
+
+# Env / secrets
+.env
+.env.*.local
+secrets.*
+credentials
+*.key
+*.pem
+*.p12
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Test coverage / reports
+coverage/
+.nyc_output/
+jest-report/
+playwright-report/
+
+# Caches
+.cache/
+.parcel-cache/
+.pnp/
+.pnp.cjs
+.vscode-test/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Misc / temporary
+*.tmp
+*.bak
+*.seed
+*.pid
+
+# Optional: compiled artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Keep project inputs and source tracked unless you intentionally want them ignored.
