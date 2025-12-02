@@ -18,47 +18,29 @@ try {
 	const lines: string[] = data.split(/\r?\n/);
 
 	let currPosition: number = 50;
-	let cuntZero: number = 0;
-	let temp: number = 0;
+	let zeroCount: number = 0;
+
 	console.log(currPosition);
 	for (let i: number = 0; i < lines.length; i++) {
-		const line = lines[i] ?? '';
+		const line = (lines[i] ?? '').trim();
+		if (!line) continue;
+
 		const dir: string = line.slice(0, 1);
 		const val: number = parseInt(line.slice(1));
 
 		if (dir === 'L') {
-			temp = (currPosition - val) % 100;
-
-			if (temp < 0) {
-				currPosition = 100 + temp;
-			} else if (temp >= 100) {
-				currPosition = temp - 100;
-			} else {
-				currPosition = temp;
-			}
-
-			if (currPosition === 0) {
-				cuntZero += 1;
-			}
+			currPosition = (currPosition - val) % 100;
+			if (currPosition < 0) currPosition += 100;
 		} else if (dir === 'R') {
-			temp = (currPosition + val) % 100;
-
-			if (temp < 0) {
-				currPosition = 100 - temp;
-			} else if (temp >= 100) {
-				currPosition = temp - 100;
-			} else {
-				currPosition = temp;
-			}
-
-			if (currPosition === 0) {
-				cuntZero += 1;
-			}
+			currPosition = (currPosition + val) % 100;
 		}
-		// console.log(val, dir, currPosition);
+
+		if (currPosition === 0) {
+			zeroCount += 1;
+		}
 	}
 	console.log('----------------------------------------------/n');
-	console.log('Zero Count: ', cuntZero);
+	console.log('Zero Count: ', zeroCount);
 } catch (err) {
 	console.error(err);
 }
